@@ -121,3 +121,27 @@ footer * {
   color: var(--ink);
   border-color: var(--pink);
 }
+
+
+/* Black navigation bar containing the ELåiVA logo and menu links */
+.site-header {
+  background: #000000 !important;
+  border-bottom: 1px solid #292929 !important;
+}
+.site-header .brand > span,
+.site-header .brand small,
+.site-header nav,
+.site-header nav a:not(.nav-cta) {
+  color: #ffffff !important;
+}
+.site-header .nav-cta {
+  background: var(--pink) !important;
+  color: #191719 !important;
+  border-color: var(--pink) !important;
+}
+@media (max-width: 680px) {
+  .site-header nav {
+    background: #000000 !important;
+    border-bottom-color: #292929 !important;
+  }
+}
