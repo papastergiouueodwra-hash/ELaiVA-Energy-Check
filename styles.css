@@ -99,3 +99,25 @@ footer .brand small,
 footer > span {
   color: #62565c;
 }
+
+
+/* Make the top and bottom horizontal bars black */
+.announcement,
+.site-header,
+.ticker,
+footer {
+  background: #191719 !important;
+  color: #f8edf1 !important;
+  border-color: #383238;
+}
+.site-header nav,
+.announcement *,
+.ticker *,
+footer * {
+  color: #f8edf1;
+}
+.site-header .nav-cta {
+  background: var(--pink);
+  color: var(--ink);
+  border-color: var(--pink);
+}
