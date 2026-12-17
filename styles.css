@@ -11,3 +11,8 @@
 .digital-button{padding:13px 17px;font-size:9px;letter-spacing:.08em;}
 .digital-button span{margin-left:18px;}
 @media(max-width:680px){.digital-solutions{margin-top:19px;}.digital-solutions p{font-size:11px;}}
+
+
+/* Prominent link from the hero to the ELåiVA introduction */
+.hero-about-button{border:1px solid #e5d6dc;min-width:190px;}
+@media(max-width:680px){.hero-actions{flex-wrap:wrap;gap:12px;}.hero-about-button{min-width:0;}}
