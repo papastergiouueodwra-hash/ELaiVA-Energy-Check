@@ -16,3 +16,58 @@
 /* Prominent link from the hero to the ELåiVA introduction */
 .hero-about-button{border:1px solid #e5d6dc;min-width:190px;}
 @media(max-width:680px){.hero-actions{flex-wrap:wrap;gap:12px;}.hero-about-button{min-width:0;}}
+
+
+/* Revised palette: swap dark and pink surfaces while preserving text contrast */
+.announcement,
+footer,
+.button-light {
+  background: var(--pink);
+  color: var(--ink);
+}
+.button-dark {
+  background: var(--pink);
+  color: var(--ink);
+}
+.button-dark:hover,
+.button-light:hover {
+  background: #e7c7d3;
+  color: var(--ink);
+}
+.ticker,
+.check-section,
+.energy-card,
+.about-mark {
+  background: var(--ink);
+}
+.ticker div,
+.check-intro h2,
+.check-intro h2 em,
+.check-intro > p,
+.form-aside p,
+.form-aside b {
+  color: #f8edf1;
+}
+.ticker i,
+.form-aside > span {
+  color: #e7a9c1;
+}
+.energy-card {
+  color: #f8edf1;
+  box-shadow: 0 28px 70px #19171933;
+}
+.energy-card .arrow-round {
+  border-color: #f1dce4;
+  color: #f8edf1;
+}
+.about-mark {
+  color: #f1dce4;
+}
+footer .brand small,
+footer > span {
+  color: #62565c;
+}
+.digital-button {
+  background: var(--pink);
+  color: var(--ink);
+}
