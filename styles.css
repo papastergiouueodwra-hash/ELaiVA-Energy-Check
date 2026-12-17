@@ -3,3 +3,11 @@
 /* About section: clearer, slightly larger and stronger typography */
 .about-copy>p{font-size:15px;font-weight:600;line-height:1.85;color:#62585e;}
 @media(max-width:680px){.about-copy>p{font-size:14px;line-height:1.8;}}
+
+
+/* Link to ELåiVA's digital solutions website */
+.digital-solutions{margin-top:22px;max-width:460px;}
+.digital-solutions p{font-size:12px;line-height:1.75;color:#81767d;margin:0 0 13px;}
+.digital-button{padding:13px 17px;font-size:9px;letter-spacing:.08em;}
+.digital-button span{margin-left:18px;}
+@media(max-width:680px){.digital-solutions{margin-top:19px;}.digital-solutions p{font-size:11px;}}
