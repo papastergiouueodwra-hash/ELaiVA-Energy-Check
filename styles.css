@@ -71,3 +71,31 @@ footer > span {
   background: var(--pink);
   color: var(--ink);
 }
+
+
+/* Complete the palette swap on the header/navigation and footer bars */
+.site-header {
+  background: rgba(241, 220, 228, .96);
+  border-bottom-color: #e4c8d3;
+}
+.site-header nav {
+  color: #30282d;
+}
+.nav-cta {
+  background: #191719;
+  border-color: #191719;
+  color: #f8edf1;
+}
+.nav-cta:hover {
+  background: #30282d;
+  color: #fff;
+}
+footer {
+  background: var(--pink);
+  color: var(--ink);
+  border-top: 1px solid #e4c8d3;
+}
+footer .brand small,
+footer > span {
+  color: #62565c;
+}
